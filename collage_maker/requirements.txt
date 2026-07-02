@@ -1,0 +1,7 @@
+streamlit
+Pillow
+numpy
+opencv-python-headless
+shapely
+svgpathtools
+scipy
