@@ -67,20 +67,20 @@ body {
 }
 
 .full-img {
-    position: absolute;
+    position: fixed;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%) scale(0.8);
     opacity: 0;
     pointer-events: none; /* Ignore hover on the popped out image itself */
-    max-width: 25vw; /* Allow it to grow to its natural shape */
-    max-height: 40vh;
+    max-width: 60vw; /* Allow it to grow even larger in the center! */
+    max-height: 80vh;
     width: auto;
     height: auto;
-    border-radius: 6px;
-    box-shadow: 0 15px 40px rgba(0,0,0,0.8);
-    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-    z-index: -1;
+    border-radius: 8px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.9);
+    transition: all 0.4s cubic-bezier(0.19, 1, 0.22, 1);
+    z-index: 999;
 }
 
 .img-wrapper:hover {
@@ -93,8 +93,8 @@ body {
 
 .img-wrapper:hover .full-img {
     opacity: 1;
-    z-index: 100;
-    transform: translate(-50%, -50%) scale(1.1);
-    border: 2px solid var(--accent-color);
+    z-index: 9999;
+    transform: translate(-50%, -50%) scale(1); /* 1 is already big enough since max-width is 60vw */
+    border: 3px solid var(--accent-color);
     filter: sepia(0) grayscale(0) contrast(1.2);
 }
